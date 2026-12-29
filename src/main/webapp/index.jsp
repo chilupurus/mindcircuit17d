@@ -110,7 +110,7 @@
         <section class="pillars" aria-label="Core Principles">
             <div class="pillar">
                 <strong>Work Hard</strong>
-                <span>Show up daily, debug the real root cause, and master the fundamentals.</span>
+                <span>Show up everyday, debug the real root cause, and master the fundamentals.</span>
             </div>
             <div class="pillar">
                 <strong>Work Smart</strong>
