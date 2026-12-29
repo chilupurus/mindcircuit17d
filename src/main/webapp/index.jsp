@@ -117,7 +117,7 @@
                 <span>Automate the repetitive, verify every change, and design for zero downtime.</span>
             </div>
             <div class="pillar">
-                <strong>Trust the Universe</strong>
+                <strong>Trust the Process</strong>
                 <span>Stay grounded, stay patient, and keep shipping toward the bigger picture.</span>
             </div>
         </section>
